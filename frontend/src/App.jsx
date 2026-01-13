@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 
-const API_URL = "http://localhost:8000/usage";
+const API_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:8000/usage";
 
 const SORTABLE_COLUMNS = new Set(["report_name", "credits_used"]);
 const DEFAULT_PAGE_SIZE = 10;
